@@ -1,0 +1,25 @@
+{
+    "products": [
+        {
+            "id": "1",
+            "mark": "audi",
+            "model": "rs6",
+            "price": 392832,
+            "isActive": true
+        },
+        {
+            "id": "2",
+            "mark": "toyota",
+            "model": "supra a80",
+            "price": 39283232,
+            "isActive": true
+        },
+        {
+            "id": "3",
+            "mark": "subaru",
+            "model": "impreza sti",
+            "price": 10000,
+            "isActive": true
+        }
+    ]
+}
